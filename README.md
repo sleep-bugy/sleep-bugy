@@ -88,7 +88,7 @@ I spend most of my time exploring Android internals, improving kernel performanc
 ---
 
 <p align = "center">
-	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
+	<img src = "https://github.com/sleep-bugy/snk/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
 </p>
 ## ☕ Support My Work
 
