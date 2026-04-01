@@ -78,10 +78,10 @@ I spend most of my time exploring Android internals, improving kernel performanc
 ---
 
 <p align="center">
-<a href="https://www.projectsleep.site"><img src="https://img.shields.io/badge/-projectsleep.site-3423A6?style=flat&logo=Google-Chrome&logoColor=blue"/></a>
-<a href="https://telegram.com/in/AVS1508"><img src="https://img.shields.io/badge/-manusiatukangtidur-0077B5?style=flat&logo=Telegram&logoColor=white"/></a>
-<a href="mailto: mohammadadisetiawan09@gmail.com"><img src="https://img.shields.io/badge/-mohammadadisetiawan09-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://instagram.com/adistwn"><img src="https://img.shields.io/badge/-@mohammadxai-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
+<a href="https://www.projectsleep.site"><img src="https://img.shields.io/badge/-ProjectSleep-3423A6?style=flat&logo=Google-Chrome&logoColor=blue"/></a>
+<a href="https://telegram.com/in/manusiatukangtidur"><img src="https://img.shields.io/badge/-MohammadAdi-0077B5?style=flat&logo=Telegram&logoColor=white"/></a>
+<a href="mailto: mohammadadisetiawan09@gmail.com"><img src="https://img.shields.io/badge/-mohammadadisetiawan-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
+<a href="https://instagram.com/adistwn"><img src="https://img.shields.io/badge/-Mohammadxai-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
 <a href="https://facebook.com/mohammadadi"><img src="https://img.shields.io/badge/-MohammadAdi-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
 </p>
 
