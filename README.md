@@ -90,7 +90,7 @@ Project Sleep sources (kernel, device/vendor trees, ROM-side packages for perido
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=sleep-bugy&theme=transparent&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=sleep-bugy&theme=transparent&hide_border=true" />
 </p>
 
 <p align="center">
