@@ -36,12 +36,7 @@ I'm self-taught and still learning, so a lot of what's here is me figuring thing
 
 ### Tools I reach for
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,kotlin,java,androidstudio,linux,bash&perline=8" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,svelte,react,nextjs,tailwind,nodejs,postgres,cloudflare,git,githubactions&perline=10" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,rust,kotlin,java,py,bash,linux,arch,androidstudio,gradle,flutter,dart,ts,js,html,css,svelte,react,nextjs,tailwind,nodejs,php,laravel,postgres,mysql,sqlite,mongodb,supabase,firebase,cloudflare,vercel,netlify,azure,git,github,githubactions,gitlab,figma,vscode&perline=20" width="600" />
 
 <br>
 
